@@ -78,3 +78,4 @@ This repository serves as a public timestamped disclosure of the Om10G concept, 
 ## Contact
 Founder: Omprakash Mewada  
 Project: Om10G Global Satellite Network
+call 6232089041
